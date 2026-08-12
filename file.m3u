@@ -1,0 +1,43 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Ekhon TV" group-title="News", Ekhon TV
+http://10.114.130.254:3255/EKHONTV/index.m3u8
+
+#EXTINF:-1 tvg-name="Channel i" group-title="Entertainment", Channel i
+http://10.114.130.254:3255/chnnel-i/index.m3u8
+
+#EXTINF:-1 tvg-name="Channel 24" group-title="News", Channel 24
+http://10.114.130.254:3255/CH24/index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV" group-title="News", Jamuna TV
+http://10.114.130.254:3255/JAMUNATV/index.m3u8
+
+#EXTINF:-1 tvg-name="News 24" group-title="News", News 24
+http://10.114.130.254:325/NEWS24LIVE/index.m3u8
+
+#EXTINF:-1 tvg-name="Somoy TV" group-title="News", Somoy TV
+http://10.114.130.254:3255/somyyt/index.m3u8
+
+#EXTINF:-1 tvg-name="Bangla Vision" group-title="Entertainment", Bangla Vision
+http://10.114.130.254:3255/BanglaV/index.m3u8
+
+#EXTINF:-1 tvg-name="NTV" group-title="Entertainment", NTV
+http://10.114.130.254:3255/NTVLive1/index.m3u8
+
+#EXTINF:-1 tvg-name="Desh TV" group-title="Entertainment", Desh TV
+http://10.114.130.254:3255/DeshTV/index.m3u8
+
+#EXTINF:-1 tvg-name="Ekattor TV" group-title="News", Ekattor TV
+http://10.114.130.254:3255/ekattor_nk/index.m3u8
+
+#EXTINF:-1 tvg-name="Independent TV" group-title="News", Independent TV
+http://10.114.130.254:3255/indopendettv/index.m3u8
+
+#EXTINF:-1 tvg-name="Channel 53" group-title="General", Channel 53
+http://10.91.91.91:8080/53/index.m3u8
+
+#EXTINF:-1 tvg-name="Channel 06" group-title="General", Channel 06
+http://10.91.91.91:8080/06/index.m3u8
+
+#EXTINF:-1 tvg-name="Channel 40" group-title="General", Channel 40
+http://10.91.91.91:8080/40/index.m3u8
